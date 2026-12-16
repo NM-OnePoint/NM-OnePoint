@@ -11,7 +11,7 @@
   "icons": [
     {
       "src": "assets/logos/logo.jpg",
-      "sizes": "*",
+      "sizes": "1254x1254",
       "type": "image/jpeg",
       "purpose": "any"
     }
